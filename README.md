@@ -3,7 +3,7 @@
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,rider,unity,powershell,git,github&theme=dark" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,rider,unity,powershell,git,github&theme=dark" alt="skills" />
 </p>
 
 ## About Me
